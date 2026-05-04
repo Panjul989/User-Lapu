@@ -1,0 +1,252 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+body {
+  background: #000;
+  color: white;
+  overflow-x: hidden;
+}
+/* GRID PROJECT */
+.project-grid {
+  display: grid;
+  gap: 30px;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  margin-top: 40px;
+}
+
+/* Container gambar project */
+.project-item {
+  border-radius: 12px;
+  overflow: hidden;
+  background: rgba(255,255,255,0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-item:hover {
+  transform: translateY(-5px) scale(1.02);
+  box-shadow: 0 10px 20px rgba(34,211,238,0.2);
+}
+
+/* Gambar project */
+.project-item img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.project-item img:hover {
+  transform: scale(1.05);
+}
+
+/* Judul dan deskripsi */
+.project-item h3 {
+  margin: 15px 15px 5px 15px;
+  color: #fff;
+}
+
+.project-item p {
+  margin: 0 15px 15px 15px;
+  color: #aaa;
+  font-size: 0.9rem;
+}
+
+.project-item a {
+  display: inline-block;
+  margin: 0 15px 15px 15px;
+  color: #22d3ee;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.project-item a:hover {
+  color: #3b82f6;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .project-item img {
+    height: 180px;
+  }
+}
+
+@media (max-width: 640px) {
+  .project-item img {
+    height: 150px;
+  }
+}
+/* NAV */
+.nav {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 100;
+  background: rgba(0,0,0,0.4);
+  backdrop-filter: blur(20px);
+}
+
+.container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 15px 20px;
+  display: flex;
+  justify-content: space-between;
+}
+
+nav a {
+  color: #aaa;
+  margin-left: 20px;
+  text-decoration: none;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: white;
+}
+
+.logo {
+  font-weight: 600;
+}
+
+/* HERO */
+.hero {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 0 20px;
+}
+
+.hero h1 {
+  font-size: clamp(2.5rem, 5vw, 5rem);
+  letter-spacing: -2px;
+}
+
+.hero p {
+  margin-top: 20px;
+  color: #aaa;
+  max-width: 600px;
+  margin-inline: auto;
+}
+
+/* SECTIONS */
+.panel {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  padding: 120px 20px;
+}
+
+.dark {
+  background: #0b0b0b;
+}
+
+.panel-content {
+  max-width: 900px;
+  margin: auto;
+  text-align: center;
+}
+
+.panel h2 {
+  font-size: 3rem;
+  letter-spacing: -1px;
+}
+
+.panel p {
+  margin-top: 20px;
+  color: #aaa;
+}
+
+/* SHOWCASE */
+.showcase {
+  margin-top: 60px;
+  display: grid;
+  gap: 40px;
+}
+
+.showcase-item img {
+  width: 100%;
+  border-radius: 20px;
+  transform: scale(1);
+  transition: 0.6s;
+}
+
+.showcase-item img:hover {
+  transform: scale(1.05);
+}
+
+.showcase-item h3 {
+  margin-top: 10px;
+  color: #fff;
+}
+
+/* TEXT EFFECTS */
+.text-glow {
+  text-shadow: 0 0 10px rgba(34,211,238,0.4),
+               0 0 20px rgba(59,130,246,0.3);
+}
+
+/* TYPING EFFECT */
+.typing {
+  overflow: hidden;
+  white-space: nowrap;
+  border-right: 2px solid #22d3ee;
+  width: 0;
+  animation: typing 3s steps(30, end) forwards, blink 0.8s infinite;
+}
+
+#typing-text::after {
+  content: "|";
+  animation: blink 0.8s infinite;
+  color: #22d3ee;
+}
+
+@keyframes typing {
+  from { width: 0; }
+  to { width: 100%; }
+}
+
+@keyframes blink {
+  50% { opacity: 0; }
+}
+
+/* TEXT HOVER */
+.text-hover {
+  transition: 0.3s ease;
+}
+
+.text-hover:hover {
+  color: #22d3ee;
+  transform: translateY(-2px);
+}
+
+/* Container gambar project */
+.image-container {
+  height: 250px; /* tinggi tetap */
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.project-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.project-img:hover {
+  transform: scale(1.05);
+}
+
+/* Responsive: kalau mau di mobile gambar tetap rapi */
+@media (max-width: 640px) {
+  .image-container {
+    height: 200px; /* lebih kecil untuk mobile */
+  }
+}
